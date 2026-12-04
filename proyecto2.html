@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BARBAS HATS | Tienda de gorras</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Iconos Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+:root {
+    --negro: #111111;
+    --naranja: #ff7900;
+    --dorado: #d5a52a;
+    --fondo: #1b1b1b;
+}
+
+body {
+    background: var(--negro);
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background: #080808;
+    border-bottom: 2px solid var(--naranja);
+}
+
+.navbar-brand {
+    color: var(--naranja) !important;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: var(--naranja) !important;
+}
+
+.hero {
+    background: linear-gradient(120deg, #080808, #38200c, #111);
+    padding: 85px 15px;
+    text-align: center;
+}
+
+.hero h1 {
+    color: var(--naranja);
+    font-size: clamp(35px, 6vw, 65px);
+    font-weight: bold;
+}
+
+.hero p {
+    color: #ddd;
+    font-size: 18px;
+}
+
+.btn-naranja {
+    background: var(--naranja);
+    color: black;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-naranja:hover {
+    background: var(--dorado);
+    color: black;
+}
+
+.titulo {
+    color: var(--naranja);
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.producto {
+    background: #222;
+    border: 1px solid #75400e;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: .3s;
+    height: 100%;
+}
+
+.producto:hover {
+    transform: translateY(-7px);
+    border-color: var(--naranja);
+    box-shadow: 0 5px 20px #ff790044;
+}
+
+.producto img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    background: #333;
+}
+
+.producto .card-body {
+    padding: 18px;
+}
+
+.producto h5 {
+    color: var(--dorado);
+    font-weight: bold;
+}
+
+.precio {
+    color: var(--naranja);
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.seccion {
+    padding: 65px 0;
+}
+
+.filtros input,
+.filtros select,
+.form-control,
+.form-select {
+    background-color: #292929;
+    border: 1px solid #777;
+    color: white;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #292929;
+    color: white;
+    border-color: var(--naranja);
+    box-shadow: 0 0 5px var(--naranja);
+}
+
+.form-control::placeholder {
+    color: #bbb;
+}
+
+.oferta {
+    background: linear-gradient(120deg, #3b210d, #111);
+    border: 1px solid var(--dorado);
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+}
+
+.oferta h2 {
+    color: var(--naranja);
+}
+
+.tabla {
+    background: #222;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.table {
+    color: white;
+}
+
+.table thead {
+    background: var(--naranja);
+    color: black;
+}
+
+.modal-content {
+    background: #222;
+    color: white;
+    border: 1px solid var(--naranja);
+}
+
+.modal-header {
+    border-bottom: 1px solid #555;
+}
+
+.modal-footer {
+    border-top: 1px solid #555;
+}
+
+footer {
+    background: #080808;
+    border-top: 2px solid var(--naranja);
+    padding: 25px;
+    text-align: center;
+}
+
+footer span {
+    color: var(--naranja);
+}
+
+#ticket {
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#ticket h4 {
+    color: #d66a00;
+}
+
+.carrito {
+    color: var(--naranja);
+    font-weight: bold;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    background: #171717;
+}
+
+@media (max-width: 600px) {
+    .carousel-item img {
+        height: 220px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR DE BOOTSTRAP -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand" href="#">BARBAS HATS</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#inicio">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#catalogo">Gorras</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#ofertas">Ofertas</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#precios">Precios</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#comprar">Comprar</a>
+                </li>
+            </ul>
+
+            <span class="carrito ms-lg-3">
+                <i class="bi bi-cart-fill"></i>
+                <span id="contador">0</span>
+            </span>
+
+        </div>
+    </div>
+</nav>
+
+<!-- PORTADA -->
+<header class="hero" id="inicio">
+    <div class="container">
+        <h1>BARBAS HATS</h1>
+        <p>Estilo, calidad y personalidad en cada gorra.</p>
+
+        <a href="#catalogo" class="btn btn-naranja btn-lg mt-3">
+            Ver catálogo <i class="bi bi-arrow-right"></i>
+        </a>
+    </div>
+</header>
+
+<!-- CARRUSEL BOOTSTRAP -->
+<section class="container seccion">
+    <h2 class="titulo">NUESTRA COLECCIÓN</h2>
+
+    <div id="carrusel" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carrusel"
+                data-bs-slide-to="0" class="active"></button>
+
+            <button type="button" data-bs-target="#carrusel"
+                data-bs-slide-to="1"></button>
+
+            <button type="button" data-bs-target="#carrusel"
+                data-bs-slide-to="2"></button>
+
+            <button type="button" data-bs-target="#carrusel"
+                data-bs-slide-to="3"></button>
+        </div>
+
+        <div class="carousel-inner rounded">
+
+            <div class="carousel-item active">
+                <img src="https://barbashatsmexico.com.mx/cdn/shop/files/gorra-b-skull-frontal.webp?v=1790128778&width=3840"
+                    class="d-block w-100" alt="B Skull">
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://barbashatsmexico.com.mx/cdn/shop/files/gorra-rom-frontal.webp?v=1790134904&width=3840"
+                    class="d-block w-100" alt="ROM">
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://barbashatsmexico.com.mx/cdn/shop/files/gorra-all-star-front.webp?v=1790128627&width=3840"
+                    class="d-block w-100" alt="All Star">
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://barbashatsmexico.com.mx/cdn/shop/files/gorra-rich-life-black-front.webp?v=1790131615&width=3840"
+                    class="d-block w-100" alt="Rich Life Black">
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button"
+            data-bs-target="#carrusel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button"
+            data-bs-target="#carrusel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+</section>
+
+<!-- CATÁLOGO -->
+<section class="seccion" id="catalogo">
+    <div class="container">
+        <h2 class="titulo">CATÁLOGO DE GORRAS</h2>
+
+        <div class="row g-3 mb-4 filtros">
+            <div class="col-md-6">
+                <input type="text" id="buscador"
+                    class="form-control"
+                    placeholder="Buscar una gorra...">
+            </div>
+
+            <div class="col-md-6">
+                <select id="ordenar" class="form-select">
+                    <option value="normal">Orden original</option>
+                    <option value="menor">Precio menor a mayor</option>
+                    <option value="mayor">Precio mayor a menor</option>
+                    <option value="nombre">Orden alfabético</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="row g-4" id="productos"></div>
+
+        <p class="text-center mt-4" id="sinResultados"
+            style="display:none; color:#ff7900;">
+            No se encontraron gorras.
+        </p>
+    </div>
+</section>
+
+<!-- OFERTAS -->
+<section class="seccion" id="ofertas">
+    <div class="container">
+        <div class="oferta">
+            <h2>
+                <i class="bi bi-tags-fill"></i>
+                OFERTAS ESPECIALES
+            </h2>
+
+            <p class="fs-5">
+                Compra más gorras y obtén descuentos especiales.
+            </p>
+
+            <p>3 a 5 gorras: <strong>10% de descuento</strong></p>
+            <p>6 o más gorras: <strong>15% de descuento</strong></p>
+
+            <a href="#comprar" class="btn btn-naranja">
+                Aprovechar oferta
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- TABLA DE PRECIOS -->
+<section class="seccion" id="precios">
+    <div class="container">
+        <h2 class="titulo">LISTA DE PRECIOS</h2>
+
+        <div class="tabla table-responsive">
+            <table class="table table-dark table-striped text-center">
+                <thead>
+                    <tr>
+                        <th>Modelo</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaPrecios"></tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- FORMULARIO DE COMPRA -->
+<section class="seccion" id="comprar">
+    <div class="container">
+        <h2 class="titulo">REALIZA TU COMPRA</h2>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-7">
+                <div class="card producto p-4">
+
+                    <form id="formCompra">
+
+                        <div class="mb-3">
+                            <label class="form-label">Nombre del cliente</label>
+                            <input type="text" id="cliente"
+                                class="form-control" required
+                                placeholder="Escribe tu nombre">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Selecciona tu gorra</label>
+                            <select id="gorra" class="form-select" required>
+                                <option value="">Selecciona un modelo</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Precio unitario</label>
+                            <input type="text" id="precio"
+                                class="form-control" readonly
+                                placeholder="Precio de la gorra">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Cantidad</label>
+                            <input type="number" id="cantidad"
+                                class="form-control" min="1" max="20"
+                                value="1" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Método de pago</label>
+                            <select id="pago" class="form-select" required>
+                                <option value="">Selecciona un método</option>
+                                <option>Efectivo</option>
+                                <option>Tarjeta</option>
+                                <option>Transferencia</option>
+                            </select>
+                        </div>
+
+                        <div class="oferta mb-3">
+                            <h5>Resumen de compra</h5>
+
+                            <p>
+                                Subtotal:
+                                $<span id="subtotal">0</span> MXN
+                            </p>
+
+                            <p>
+                                Descuento:
+                                <span id="descuento">0</span>%
+                            </p>
+
+                            <h4 class="text-warning">
+                                Total:
+                                $<span id="total">0</span> MXN
+                            </h4>
+                        </div>
+
+                        <button type="submit" class="btn btn-naranja w-100">
+                            <i class="bi bi-bag-check-fill"></i>
+                            Generar ticket
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MODAL DEL TICKET -->
+<div class="modal fade" id="modalTicket" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="bi bi-receipt"></i>
+                    Ticket de compra
+                </h5>
+
+                <button type="button" class="btn-close btn-close-white"
+                    data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <div id="ticket">
+
+                    <h4 class="text-center">BARBAS HATS</h4>
+                    <p class="text-center">Comprobante de compra</p>
+                    <hr>
+
+                    <p><strong>Número de ticket:</strong>
+                        <span id="tNumero"></span>
+                    </p>
+
+                    <p><strong>Fecha:</strong>
+                        <span id="tFecha"></span>
+                    </p>
+
+                    <p><strong>Cliente:</strong>
+                        <span id="tCliente"></span>
+                    </p>
+
+                    <p><strong>Producto:</strong>
+                        <span id="tGorra"></span>
+                    </p>
+
+                    <p><strong>Precio unitario:</strong>
+                        $<span id="tPrecio"></span>
+                    </p>
+
+                    <p><strong>Cantidad:</strong>
+                        <span id="tCantidad"></span>
+                    </p>
+
+                    <p><strong>Subtotal:</strong>
+                        $<span id="tSubtotal"></span>
+                    </p>
+
+                    <p><strong>Descuento:</strong>
+                        <span id="tDescuento"></span>%
+                    </p>
+
+                    <p><strong>Importe descontado:</strong>
+                        $<span id="tImporteDescuento"></span>
+                    </p>
+
+                    <p><strong>Método de pago:</strong>
+                        <span id="tPago"></span>
+                    </p>
+
+                    <hr>
+
+                    <h4>
+                        Total: $<span id="tTotal"></span> MXN
+                    </h4>
+
+                    <p class="text-center mt-3">
+                        ¡Gracias por comprar en BARBAS HATS!
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-secondary"
+                    data-bs-dismiss="modal">
+                    Cerrar
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- AVISOS BOOTSTRAP -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="aviso" class="toast text-bg-dark">
+        <div class="toast-header">
+            <strong class="me-auto">BARBAS HATS</strong>
+            <button class="btn-close" data-bs-dismiss="toast"></button>
+        </div>
+        <div class="toast-body" id="mensajeAviso"></div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <h4><span>BARBAS HATS</span></h4>
+    <p>Estilo, calidad y personalidad.</p>
+    <p>© 2026 BARBAS HATS. Todos los derechos reservados.</p>
+</footer>
+
+<!-- JAVASCRIPT BOOTSTRAP -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+// CATÁLOGO DE 20 GORRAS CON SUS IMÁGENES Y PRECIOS
+
+const gorras = [
+    {
+        nombre:"B Skull",
+        precio:1420,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/gorra-b-skull-frontal.webp?v=1790128778&width=3840"
+    },
+    {
+        nombre:"ROM",
+        precio:1390,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/gorra-rom-frontal.webp?v=1790134904&width=3840"
+    },
+    {
+        nombre:"All Star",
+        precio:1350,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/gorra-all-star-front.webp?v=1790128627&width=3840"
+    },
+    {
+        nombre:"Rich Life Black",
+        precio:1350,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/gorra-rich-life-black-front.webp?v=1790131615&width=3840"
+    },
+    {
+        nombre:"77 Last Edition",
+        precio:1450,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/barbas-hats-77-last-edition-gorra-snapback-negra-vista-front.webp?v=1790103743&width=3840"
+    },
+    {
+        nombre:"BBB Hand Skull",
+        precio:1320,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/barbas-hats-gorra-bbb-hand-skull-frontal.webp?v=1790117104&width=3840"
+    },
+    {
+        nombre:"Born Crazy",
+        precio:1550,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/barbas-hats-gorra-born-crazy-frontal.webp?v=1790122096&width=3840"
+    },
+    {
+        nombre:"B Cross Camo",
+        precio:1450,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/barbas-hats-gorra-bcross-camo-frontal.webp?v=1790104496&width=3840"
+    },
+    {
+        nombre:"Dark Nebula",
+        precio:1650,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/nebula-dark.webp?v=1768351143&width=3840"
+    },
+    {
+        nombre:"CT Rockstar",
+        precio:1400,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/shopping_8_ea721c4d-41d8-42ea-82a3-502759408382.webp?v=1766105017&width=3840"
+    },
+    {
+        nombre:"Chrome",
+        precio:1400,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/shopping_10.webp?v=1766031860&width=3840"
+    },
+    {
+        nombre:"Oriental Tumbado",
+        precio:1390,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/shopping_2_a97b8d36-d01a-42c0-bfd7-3494e5c7b0a9.webp?v=1766104333&width=3840"
+    },
+    {
+        nombre:"CT Racing",
+        precio:1390,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/4FA60175-DD75-4B53-AB6B-732FFAFC9A51.webp?v=1766104019&width=3840"
+    },
+    {
+        nombre:"Scream",
+        precio:1450,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/406B3965-D01B-4EE9-8463-AB3BE2448446.webp?v=1766106085&width=3840"
+    },
+    {
+        nombre:"B-Star Graffiti",
+        precio:1450,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/AA91E7EE-D6D1-4F59-952A-2EB4617AF787.webp?v=1766031009&width=3840"
+    },
+    {
+        nombre:"Skull Fes",
+        precio:1420,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/barbas-hats-skull-fes-1.webp?v=1790194046&width=3840"
+    },
+    {
+        nombre:"Heartbreaker",
+        precio:1390,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/heartbreaker-willito-fes-4.webp?v=1774398391&width=3840"
+    },
+    {
+        nombre:"Rich Forever",
+        precio:1490,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/shopping_acb78aa1-4a0d-4465-9483-deb9ba69536d.webp?v=1766104429&width=3840"
+    },
+    {
+        nombre:"B Cross Pink",
+        precio:1425,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/barbas-hats-gorra-b-cross-pink-frontal.webp?v=1790115663&width=3840"
+    },
+    {
+        nombre:"Chrome Blackout",
+        precio:1450,
+        imagen:"https://barbashatsmexico.com.mx/cdn/shop/files/shopping_6_4b541d64-10bc-4eb8-bb6b-8eaad454d76b.webp?v=1766032808&width=3840"
+    }
+];
+
+let carrito = 0;
+
+
+// FORMATO DE DINERO
+
+function dinero(valor) {
+    return valor.toLocaleString("es-MX", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+    });
+}
+
+
+// MOSTRAR PRODUCTOS
+
+function mostrarGorras(lista) {
+    const contenedor = document.getElementById("productos");
+
+    contenedor.innerHTML = "";
+
+    document.getElementById("sinResultados").style.display =
+        lista.length === 0 ? "block" : "none";
+
+    lista.forEach(gorra => {
+        const originalIndex = gorras.indexOf(gorra);
+
+        contenedor.innerHTML += `
+            <div class="col-sm-6 col-lg-4 col-xl-3">
+                <div class="card producto">
+                    <img src="${gorra.imagen}"
+                        alt="${gorra.nombre}"
+                        loading="lazy">
+
+                    <div class="card-body text-center">
+                        <h5>${gorra.nombre}</h5>
+
+                        <p class="precio">
+                            $${gorra.precio.toLocaleString("es-MX")} MXN
+                        </p>
+
+                        <button class="btn btn-outline-warning w-100 mb-2"
+                            onclick="verDetalle(${originalIndex})">
+                            <i class="bi bi-eye"></i>
+                            Ver detalles
+                        </button>
+
+                        <button class="btn btn-naranja w-100"
+                            onclick="agregarCarrito(${originalIndex})">
+                            <i class="bi bi-cart-plus"></i>
+                            Agregar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        `;
+    });
+}
+
+
+// MOSTRAR TABLA DE PRECIOS
+
+function mostrarTabla() {
+    const tabla = document.getElementById("tablaPrecios");
+
+    tabla.innerHTML = "";
+
+    gorras.forEach(gorra => {
+        tabla.innerHTML += `
+            <tr>
+                <td>${gorra.nombre}</td>
+                <td>$${gorra.precio.toLocaleString("es-MX")} MXN</td>
+            </tr>
+        `;
+    });
+}
+
+
+// LLENAR SELECT DEL FORMULARIO
+
+function llenarSelect() {
+    const select = document.getElementById("gorra");
+
+    gorras.forEach((gorra, index) => {
+        select.innerHTML += `
+            <option value="${index}">
+                ${gorra.nombre}
+            </option>
+        `;
+    });
+}
+
+
+// VER DETALLE Y SELECCIONAR GORRA
+
+function verDetalle(index) {
+    const gorra = gorras[index];
+
+    document.getElementById("gorra").value = index;
+
+    actualizarPrecio();
+
+    mostrarAviso(
+        gorra.nombre + " seleccionada. Precio: $" +
+        gorra.precio + " MXN"
+    );
+
+    document.getElementById("comprar").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+
+// AGREGAR AL CARRITO
+
+function agregarCarrito(index) {
+    carrito++;
+
+    document.getElementById("contador").textContent = carrito;
+
+    document.getElementById("gorra").value = index;
+
+    actualizarPrecio();
+
+    mostrarAviso(gorras[index].nombre + " agregada al carrito.");
+}
+
+
+// BUSCADOR
+
+document.getElementById("buscador").addEventListener("input", filtrarGorras);
+
+// ORDENAR PRODUCTOS
+
+document.getElementById("ordenar").addEventListener("change", filtrarGorras);
+
+
+function filtrarGorras() {
+    const texto = document.getElementById("buscador")
+        .value.toLowerCase();
+
+    const orden = document.getElementById("ordenar").value;
+
+    let lista = gorras.filter(gorra =>
+        gorra.nombre.toLowerCase().includes(texto)
+    );
+
+    if (orden === "menor") {
+        lista.sort((a, b) => a.precio - b.precio);
+    } else if (orden === "mayor") {
+        lista.sort((a, b) => b.precio - a.precio);
+    } else if (orden === "nombre") {
+        lista.sort((a, b) =>
+            a.nombre.localeCompare(b.nombre)
+        );
+    }
+
+    mostrarGorras(lista);
+}
+
+
+// PRECIO AUTOMÁTICO
+
+function actualizarPrecio() {
+    const indice = document.getElementById("gorra").value;
+
+    const precio = document.getElementById("precio");
+
+    if (indice === "") {
+        precio.value = "";
+    } else {
+        precio.value = "$" + dinero(gorras[indice].precio) + " MXN";
+    }
+
+    calcularTotal();
+}
+
+
+// CALCULAR SUBTOTAL, DESCUENTO Y TOTAL
+
+function calcularTotal() {
+    const indice = document.getElementById("gorra").value;
+
+    const cantidad = Number(document.getElementById("cantidad").value);
+
+    let subtotal = 0;
+    let porcentaje = 0;
+    let descuento = 0;
+    let total = 0;
+
+    if (
+        indice !== "" &&
+        cantidad >= 1 &&
+        cantidad <= 20
+    ) {
+        const precioUnitario = gorras[indice].precio;
+
+        subtotal = precioUnitario * cantidad;
+
+        if (cantidad >= 6) {
+            porcentaje = 15;
+        } else if (cantidad >= 3) {
+            porcentaje = 10;
+        }
+
+        descuento = subtotal * (porcentaje / 100);
+
+        total = subtotal - descuento;
+    }
+
+    document.getElementById("subtotal").textContent =
+        dinero(subtotal);
+
+    document.getElementById("descuento").textContent =
+        porcentaje;
+
+    document.getElementById("total").textContent =
+        dinero(total);
+}
+
+
+// NOTIFICACIONES BOOTSTRAP
+
+function mostrarAviso(mensaje) {
+    document.getElementById("mensajeAviso").textContent = mensaje;
+
+    const toast = new bootstrap.Toast(
+        document.getElementById("aviso")
+    );
+
+    toast.show();
+}
+
+
+// GENERAR TICKET DE COMPRA
+
+document.getElementById("formCompra").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const cliente = document.getElementById("cliente").value.trim();
+
+    const indice = document.getElementById("gorra").value;
+
+    const cantidad = Number(document.getElementById("cantidad").value);
+
+    const pago = document.getElementById("pago").value;
+
+
+    // VALIDAR DATOS
+
+    if (cliente === "") {
+        mostrarAviso("Escribe el nombre del cliente.");
+        return;
+    }
+
+    if (indice === "") {
+        mostrarAviso("Selecciona una gorra.");
+        return;
+    }
+
+    if (!Number.isInteger(cantidad) || cantidad < 1 || cantidad > 20) {
+        mostrarAviso("La cantidad debe ser de 1 a 20 gorras.");
+        return;
+    }
+
+    if (pago === "") {
+        mostrarAviso("Selecciona un método de pago.");
+        return;
+    }
+
+
+    // OBTENER DATOS DE LA COMPRA
+
+    const gorra = gorras[indice];
+
+    const precioUnitario = gorra.precio;
+
+    const subtotal = precioUnitario * cantidad;
+
+    let porcentaje = 0;
+
+    if (cantidad >= 6) {
+        porcentaje = 15;
+    } else if (cantidad >= 3) {
+        porcentaje = 10;
+    }
+
+    const descuento = subtotal * (porcentaje / 100);
+
+    const total = subtotal - descuento;
+
+
+    // CREAR NÚMERO Y FECHA DEL TICKET
+
+    const numeroTicket = "BH-" + Date.now();
+
+    const fecha = new Date().toLocaleString("es-MX");
+
+
+    // ==========================================
+    // PASO DE VARIABLES: GUARDAR DATOS DEL TICKET
+    // ==========================================
+
+    const datosTicket = {
+        numero: numeroTicket,
+        fecha: fecha,
+        cliente: cliente,
+        producto: gorra.nombre,
+        precio: precioUnitario,
+        cantidad: cantidad,
+        subtotal: subtotal,
+        descuentoPorcentaje: porcentaje,
+        importeDescuento: descuento,
+        pago: pago,
+        total: total
+    };
+
+    // Convertir el objeto a texto y guardarlo
+    localStorage.setItem(
+        "ticketBarbas",
+        JSON.stringify(datosTicket)
+    );
+
+
+    // ==========================================
+    // RECIBIR VARIABLES DEL TICKET
+    // ==========================================
+
+    const ticketRecibido = JSON.parse(
+        localStorage.getItem("ticketBarbas")
+    );
+
+
+    // COLOCAR LOS DATOS RECIBIDOS EN EL TICKET
+
+    document.getElementById("tNumero").textContent =
+        ticketRecibido.numero;
+
+    document.getElementById("tFecha").textContent =
+        ticketRecibido.fecha;
+
+    document.getElementById("tCliente").textContent =
+        ticketRecibido.cliente;
+
+    document.getElementById("tGorra").textContent =
+        ticketRecibido.producto;
+
+    document.getElementById("tPrecio").textContent =
+        dinero(ticketRecibido.precio);
+
+    document.getElementById("tCantidad").textContent =
+        ticketRecibido.cantidad;
+
+    document.getElementById("tSubtotal").textContent =
+        dinero(ticketRecibido.subtotal);
+
+    document.getElementById("tDescuento").textContent =
+        ticketRecibido.descuentoPorcentaje;
+
+    document.getElementById("tImporteDescuento").textContent =
+        dinero(ticketRecibido.importeDescuento);
+
+    document.getElementById("tPago").textContent =
+        ticketRecibido.pago;
+
+    document.getElementById("tTotal").textContent =
+        dinero(ticketRecibido.total);
+
+
+    // MOSTRAR MODAL DEL TICKET
+
+    const modal = new bootstrap.Modal(
+        document.getElementById("modalTicket")
+    );
+
+    modal.show();
+
+    mostrarAviso("¡Ticket generado correctamente!");
+
+});
+
+
+// EVENTOS DEL FORMULARIO
+
+document.getElementById("gorra").addEventListener(
+    "change",
+    actualizarPrecio
+);
+
+document.getElementById("cantidad").addEventListener(
+    "input",
+    calcularTotal
+);
+
+
+// INICIAR PÁGINA
+
+mostrarGorras(gorras);
+
+mostrarTabla();
+
+llenarSelect();
+
+actualizarPrecio();
+
+
+// =====================================
+// ALERTAS DE JAVASCRIPT
+// =====================================
+
+// ALERTA 1: alert()
+
+alert("Bienvenido, estos son tres ejemplos de alertas en JavaScript.");
+
+// ALERTA 2: prompt()
+
+const nombreUsuario = prompt(
+    "Tipo de alerta con prompt(). Escribe tu nombre aquí:"
+);
+
+// ALERTA 3: confirm()
+
+if (nombreUsuario !== null && nombreUsuario.trim() !== "") {
+
+    const aceptar = confirm(
+        "Hola " + nombreUsuario +
+        ". ¿Estás listo para conocer nuestra colección de gorras?"
+    );
+
+    if (aceptar) {
+
+        alert("¡Perfecto! Disfruta nuestro catálogo de BARBAS HATS.");
+
+    } else {
+
+        alert("¡No hay problema! Puedes explorar la tienda cuando quieras.");
+
+    }
+
+} else {
+
+    alert("No ingresaste un nombre. ¡Bienvenido de todas formas!");
+
+}
+
+</script>
+
+</body>
+</html>
+
